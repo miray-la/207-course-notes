@@ -23,7 +23,26 @@ interface Chargeable {
 }
 
 ' TODO: add "abstract class Vehicle", "class Car", and "class ElectricCar"
-'       (with their fields and methods), then add the arrows between all four
-'       types.
+abstract class Vehicle {
+    ' Add Vehicle's fields and methods here.
+}
+
+class Car {
+    ' Add Car's fields and methods here.
+}
+
+class ElectricCar {
+    ' Add ElectricCar's fields and methods here.
+}
+
+' Inheritance: Car extends Vehicle.
+Vehicle <|-- Car
+
+' Inheritance: ElectricCar extends Car.
+Car <|-- ElectricCar
+
+' Interface implementation: ElectricCar implements Chargeable.
+Chargeable <|.. ElectricCar
 
 @enduml
+
