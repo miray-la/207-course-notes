@@ -46,8 +46,8 @@ public class Point {
    */
   @Override
   public String toString() {
-    // TODO
-    return "";
+
+    return "(" + x + "," + y + ")";
   }
 
   /**
@@ -60,6 +60,15 @@ public class Point {
   public boolean equals(Object o) {
     // TODO: check that o is a Point (use `instanceof`), cast it, and compare
     //       the x and y fields.
+
+    if (this == o){
+      return true;
+    }
+
+    if (!(o instanceof Point)){
+      return false;
+    }
+
     return false;
   }
 
