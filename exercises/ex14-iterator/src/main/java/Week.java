@@ -34,6 +34,8 @@ public class Week implements Iterable<String> {
 
   @Override
   public Iterator<String> iterator() {
+
+
     // TODO: return an Iterator<String> that yields days[0], days[1], ... in
     //       order. The usual approach is a small (nested) class that implements
     //       Iterator<String>:
@@ -41,7 +43,6 @@ public class Week implements Iterable<String> {
     //         - next() returns the next day and advances, or throws
     //           java.util.NoSuchElementException if none remain.
     //       Replace the empty iterator below with an instance of your class.
-    return Collections.emptyIterator();
   }
 
   /** Prints each day of the week, one per line. */

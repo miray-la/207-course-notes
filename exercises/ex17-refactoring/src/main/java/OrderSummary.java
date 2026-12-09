@@ -56,15 +56,11 @@ public class OrderSummary {
    * @return the formatted summary, with lines separated by {@code \n}
    */
   public static String summarize(String customer, String[] itemNames, double[] itemPrices) {
-    // TODO (Slide Statements, 13.6): these three declarations are a long way from
-    //      the code that first uses them. Slide each one down to its first use.
-    double subtotal = 0.0;
-    int premiumCount = 0;
+
+    double subtotal = calculateSubtotal(itemPrices);
+    int premiumCount = countPremiumItems(itemPrices);
     double discount = 0.0;
 
-    // TODO (Split Loop, 13.5): this single loop does two unrelated jobs —
-    //      accumulating the subtotal and counting premium items. Split it into
-    //      two loops, then consider Extract Method (13.2) on each one.
     for (int i = 0; i < itemPrices.length; i++) {
       subtotal += itemPrices[i];
       if (itemPrices[i] >= 100.0) {
