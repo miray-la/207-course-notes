@@ -22,7 +22,6 @@ interface Chargeable {
   + charge() : void
 }
 
-' TODO: add "abstract class Vehicle", "class Car", and "class ElectricCar"
 abstract class Vehicle {
     ' Add Vehicle's fields and methods here.
 }
